@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quota per consumi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Quota per consumi</h1>
+
+    <div class="campo">
+      <label for="consumo">Consumo mensile (kWh):</label>
+      <input id="consumo" type="text" inputmode="decimal" placeholder="105">
+    </div>
+
+    <div class="campo">
+      <label for="punMese">PUN mese (€/kWh):</label>
+      <input id="punMese" type="text" inputmode="decimal" placeholder="0.18000">
+    </div>
+
+    <div class="campo">
+      <label for="punSpread">PUN + Spread (€/kWh):</label>
+      <input id="punSpread" type="text" readonly>
+    </div>
+
+    <div class="campo">
+      <label for="spesaEnergia">Spesa energia (€):</label>
+      <input id="spesaEnergia" type="text" readonly>
+    </div>
+
+    <div class="campo">
+      <label for="spesaRete">Spesa rete + oneri (€):</label>
+      <input id="spesaRete" type="text" readonly>
+    </div>
+
+    <div class="campo">
+      <label for="vendita">Quota vendita (€):</label>
+      <input id="vendita" type="text" inputmode="decimal" placeholder="0">
+    </div>
+
+    <div class="campo">
+      <label for="oneriGenerali">Oneri generali (€):</label>
+      <input id="oneriGenerali" type="text" inputmode="decimal" placeholder="0">
+    </div>
+
+    <div class="campo">
+      <label for="potenzaContatore">Potenza contatore (kW):</label>
+      <input id="potenzaContatore" type="text" inputmode="decimal" placeholder="3">
+    </div>
+
+    <div class="campo">
+      <label for="potenzaOutput">Spesa potenza (€):</label>
+      <input id="potenzaOutput" type="text" readonly>
+    </div>
+
+    <div class="campo">
+      <label for="segnalazioni">Segnalazioni:</label>
+      <select id="segnalazioni"></select>
+    </div>
+
+    <div class="campo">
+      <label for="sconto">Sconto (€):</label>
+      <input id="sconto" type="text" readonly>
+    </div>
+
+    <div class="campo">
+      <label for="accise">Accise (€):</label>
+      <input id="accise" type="text" inputmode="decimal" placeholder="0">
+    </div>
+
+    <div class="campo">
+      <label for="iva">IVA 10% (€):</label>
+      <input id="iva" type="text" readonly>
+    </div>
+
+    <div class="bottoni">
+      <button id="calcola" type="button">Calcola</button>
+      <button id="cancella" type="button">Cancella</button>
+    </div>
+
+    <pre id="output"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
